@@ -11907,8 +11907,8 @@
 		)
 	)
 	(sheet
-		(at 149.86 180.34)
-		(size 12.7 8.89)
+		(at 144.78 168.91)
+		(size 17.78 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -11923,7 +11923,7 @@
 		)
 		(uuid "a63978e6-053f-419c-8aec-8c40e41a2796")
 		(property "Sheetname" "Amp"
-			(at 149.86 179.6284 0)
+			(at 144.78 168.1984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11934,7 +11934,7 @@
 			)
 		)
 		(property "Sheetfile" "amp.kicad_sch"
-			(at 149.86 189.8146 0)
+			(at 144.78 184.7346 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11943,6 +11943,76 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "DSDIN" input
+			(at 144.78 171.45 180)
+			(uuid "bf02806c-db17-4a7a-86e5-b3ede57776b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCLK" input
+			(at 144.78 173.99 180)
+			(uuid "5358a3b1-e716-4be4-b8c2-17ec81bed560")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LRCK" bidirectional
+			(at 144.78 176.53 180)
+			(uuid "bb259f64-35a5-4ae0-aa7f-0890a239f511")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAULTZ" input
+			(at 162.56 171.45 0)
+			(uuid "b089bffa-e3c2-4046-b849-b2cdc6f5739f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MUTE" input
+			(at 162.56 173.99 0)
+			(uuid "75e9e0cd-dac0-4f3d-8216-f6d4e8adad0c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ASDOUT" output
+			(at 144.78 179.07 180)
+			(uuid "c3bde194-14f8-4bb7-a391-210bd126fef0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCLK" bidirectional
+			(at 144.78 181.61 180)
+			(uuid "996c0318-53eb-408d-9652-a66ef5a0c0d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
