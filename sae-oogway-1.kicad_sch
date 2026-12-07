@@ -3139,6 +3139,234 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Sensor_Humidity:HDC1080"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "HDC1080"
+				(at 3.81 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SON:Texas_PWSON-N6"
+				(at -1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/hdc1080.pdf"
+				(at -10.16 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Low Power,High Accuracy Digital Humidity Sensor with Temperature Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Temperature Humidity Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Package*SON:Texas*PWSON*N6*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "HDC1080_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "HDC1080_1_1"
+				(pin bidirectional line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(hide yes)
+					(name "DAP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -3800,6 +4028,18 @@
 		(uuid "63130262-3584-424d-bc2b-34f97c0837f7")
 	)
 	(rectangle
+		(start 15.24 111.76)
+		(end 46.99 147.32)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9c39d86e-2463-479a-b2c4-7852778e1492")
+	)
+	(rectangle
 		(start 15.24 149.86)
 		(end 72.39 195.58)
 		(stroke
@@ -3822,6 +4062,18 @@
 			)
 		)
 		(uuid "5ee03575-76c5-4f29-b8a8-4117b604d601")
+	)
+	(text "HTU21 H/T sensor"
+		(exclude_from_sim no)
+		(at 30.988 145.034 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "a5ecdf5d-b4bc-4bbc-9ae1-47b1867b572d")
 	)
 	(text "AP7361C 3V3 ldo"
 		(exclude_from_sim no)
@@ -3916,6 +4168,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "573e7465-f06b-494a-ba8d-4b9e81b648bb")
+	)
+	(junction
+		(at 29.21 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5c47f0ba-b2c1-46b6-ae2b-0ad129d973cd")
 	)
 	(junction
 		(at 189.23 36.83)
@@ -4080,6 +4338,16 @@
 			(type default)
 		)
 		(uuid "02b59c56-9149-4aae-8b7c-96401041c374")
+	)
+	(wire
+		(pts
+			(xy 29.21 138.43) (xy 29.21 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "049df261-93d4-4a1a-bbe9-cf0ac9f8ed0c")
 	)
 	(wire
 		(pts
@@ -4453,6 +4721,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 121.92) (xy 27.94 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "405fe4a4-0c48-4f0b-84e0-c56e27e63b07")
+	)
+	(wire
+		(pts
 			(xy 111.76 175.26) (xy 111.76 176.53)
 		)
 		(stroke
@@ -4533,6 +4811,16 @@
 	)
 	(wire
 		(pts
+			(xy 19.05 121.92) (xy 19.05 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b93b756-5473-44c4-a05a-e572b55a5389")
+	)
+	(wire
+		(pts
 			(xy 234.95 41.91) (xy 234.95 44.45)
 		)
 		(stroke
@@ -4583,6 +4871,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 120.65) (xy 29.21 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5966edb3-331b-4ed1-a790-bfc0b1345c9e")
+	)
+	(wire
+		(pts
 			(xy 247.65 69.85) (xy 256.54 69.85)
 		)
 		(stroke
@@ -4600,6 +4898,16 @@
 			(type default)
 		)
 		(uuid "5bcdea28-6853-41cb-9e10-e6ffbe89968b")
+	)
+	(wire
+		(pts
+			(xy 29.21 123.19) (xy 29.21 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d5bbdb7-935a-49cb-8ec6-195a68a9404f")
 	)
 	(wire
 		(pts
@@ -4633,6 +4941,16 @@
 	)
 	(wire
 		(pts
+			(xy 20.32 121.92) (xy 19.05 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a84d107-46bb-4b6f-aa9c-eaced8222f2f")
+	)
+	(wire
+		(pts
 			(xy 45.72 186.69) (xy 45.72 187.96)
 		)
 		(stroke
@@ -4640,6 +4958,16 @@
 			(type default)
 		)
 		(uuid "6bc1141a-238d-4db0-88f7-a61294526f2c")
+	)
+	(wire
+		(pts
+			(xy 44.45 130.81) (xy 39.37 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d698918-a061-4e85-948d-56dafbfb4379")
 	)
 	(wire
 		(pts
@@ -5163,6 +5491,16 @@
 	)
 	(wire
 		(pts
+			(xy 44.45 128.27) (xy 39.37 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3e271c9-63d9-4768-bbf4-e254e26984e7")
+	)
+	(wire
+		(pts
 			(xy 172.72 82.55) (xy 181.61 82.55)
 		)
 		(stroke
@@ -5331,6 +5669,16 @@
 		)
 		(uuid "402cecb3-8c52-4f73-b521-daddde6d18cf")
 	)
+	(label "SDA"
+		(at 44.45 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4ed2eac0-9507-415f-8c8e-e744a58b90a0")
+	)
 	(label "U0TXD"
 		(at 248.92 62.23 0)
 		(effects
@@ -5390,6 +5738,16 @@
 			(justify right bottom)
 		)
 		(uuid "805dcc2d-e901-4c4f-bc77-4b2990f884a4")
+	)
+	(label "SCL"
+		(at 44.45 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9e1af06f-6381-4d9b-90ab-0e530a59a818")
 	)
 	(label "ESP_D+"
 		(at 256.54 69.85 180)
@@ -6598,6 +6956,147 @@
 		)
 	)
 	(symbol
+		(lib_id "Sensor_Humidity:HDC1080")
+		(at 31.75 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "36e51316-468f-45ce-9cc4-c4463b61f717")
+		(property "Reference" "U8"
+			(at 40.894 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "HTU21"
+			(at 40.894 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_SON:Texas_PWSON-N6"
+			(at 30.48 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/hdc1080.pdf"
+			(at 21.59 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low Power,High Accuracy Digital Humidity Sensor with Temperature Sensor"
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "X"
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C83479"
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TE Connectivity"
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "HTU21D"
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "6c25a56c-b149-4d50-a6a2-cea0bfd4c68a")
+		)
+		(pin "2"
+			(uuid "b51fb9b3-31de-4b29-b872-0b59226ae56f")
+		)
+		(pin "4"
+			(uuid "197ea79f-ff9e-4b19-948e-35c2b9b39974")
+		)
+		(pin "5"
+			(uuid "a50e8e59-d214-4c97-8540-a738d8d4d01a")
+		)
+		(pin "7"
+			(uuid "fd57b80d-7937-4944-b416-d51da29d390c")
+		)
+		(pin "1"
+			(uuid "43b246f8-5e41-41b6-9354-2a0be33cb004")
+		)
+		(pin "6"
+			(uuid "8951227c-a605-4d44-a95d-b412bdbaefc3")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 212.09 25.4 0)
 		(unit 1)
@@ -7338,6 +7837,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 19.05 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bad6320-e481-4b5c-abfd-54ff58855493")
+		(property "Reference" "#PWR096"
+			(at 19.05 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 22.098 125.984 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 19.05 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 19.05 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1f8ce6cc-07bb-477d-89ae-42017ba580f3")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "#PWR096")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 265.43 77.47 90)
 		(mirror x)
@@ -7534,6 +8111,84 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 29.21 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "640e309d-74b4-41d8-a102-ecfd256a9aa4")
+		(property "Reference" "#PWR099"
+			(at 29.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 32.258 142.494 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 29.21 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f5c26b8-53fb-458f-a3b4-91191e5a527b")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -8669,6 +9324,129 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 24.13 121.92 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "893d95c7-c2cb-4278-9977-f81ce2ecaf63")
+		(property "Reference" "C31"
+			(at 20.066 117.348 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0u1"
+			(at 20.066 119.888 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 27.94 120.9548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 24.13 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics "
+			(at 24.13 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05B104KB54PNC"
+			(at 24.13 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 24.13 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C307331"
+			(at 24.13 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af823830-31d1-4f95-b584-b4d3590159e5")
+		)
+		(pin "2"
+			(uuid "31f59845-7bf0-4425-96f0-f13a0663439c")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -10758,6 +11536,83 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 29.21 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb413ffb-9bd7-471d-a22b-4bfb03c157f7")
+		(property "Reference" "#PWR097"
+			(at 29.21 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 30.734 116.586 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 29.21 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 29.21 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ad27940-307a-43bd-9776-5f77673406f1")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)
