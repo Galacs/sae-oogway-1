@@ -4488,24 +4488,26 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -6.35 6.35 0)
+			(property "Reference" "U8"
+				(at 9.144 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right)
 				)
 			)
-			(property "Value" "HDC1080"
-				(at 3.81 6.35 0)
+			(property "Value" "HTU21"
+				(at 9.144 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify right)
 				)
 			)
 			(property "Footprint" "Package_SON:Texas_PWSON-N6"
@@ -4532,6 +4534,50 @@
 				)
 			)
 			(property "Description" "Low Power,High Accuracy Digital Humidity Sensor with Temperature Sensor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Basic" "X"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part #" "C83479"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TE Connectivity"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "HTU21D"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4688,10 +4734,9 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -7.62 2.54 0)
+				(pin passive line
+					(at -10.16 0 0)
 					(length 2.54)
-					(hide yes)
 					(name "DAP"
 						(effects
 							(font
@@ -9028,6 +9073,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 30.48) (xy 257.81 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faea9369-b0da-4ec3-8716-c8e25862841d")
+	)
+	(wire
+		(pts
 			(xy 252.73 135.89) (xy 251.46 135.89)
 		)
 		(stroke
@@ -9215,6 +9270,16 @@
 			(justify left bottom)
 		)
 		(uuid "75f06dee-631f-43ac-a607-69ed07b0be5d")
+	)
+	(label "DAP"
+		(at 254 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b1e64f4-57ee-4ca0-a460-e9916b563d54")
 	)
 	(label "RF_ESP"
 		(at 50.8 45.72 0)
