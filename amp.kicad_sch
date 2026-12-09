@@ -3293,6 +3293,10 @@
 		(uuid "9105145f-508f-48f3-8bb6-538f21b8da58")
 	)
 	(no_connect
+		(at 77.47 91.44)
+		(uuid "922de457-7f79-4326-83b4-53d5a64e1ef8")
+	)
+	(no_connect
 		(at 110.49 99.06)
 		(uuid "97ffd297-9e99-41a1-b173-c414c0eb65ec")
 	)
@@ -4512,16 +4516,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 91.44) (xy 77.47 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a17e47ff-54f9-4319-8029-b7bcd2c58b2e")
-	)
-	(wire
-		(pts
 			(xy 71.12 121.92) (xy 71.12 123.19)
 		)
 		(stroke
@@ -5459,17 +5453,6 @@
 			(justify right)
 		)
 		(uuid "de33452c-6b97-4404-8d0e-edaeabbe2815")
-	)
-	(hierarchical_label "ASDOUT"
-		(shape output)
-		(at 73.66 91.44 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "edfdfa64-902d-4095-a329-2d9eaec06f59")
 	)
 	(symbol
 		(lib_id "power:GND")

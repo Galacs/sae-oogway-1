@@ -21394,8 +21394,8 @@
 		)
 	)
 	(sheet
-		(at 187.96 148.59)
-		(size 17.78 15.24)
+		(at 187.96 151.13)
+		(size 17.78 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -21410,7 +21410,7 @@
 		)
 		(uuid "a63978e6-053f-419c-8aec-8c40e41a2796")
 		(property "Sheetname" "Audio"
-			(at 187.96 147.8784 0)
+			(at 187.96 150.4184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21433,7 +21433,7 @@
 			)
 		)
 		(pin "DSDIN" input
-			(at 187.96 151.13 180)
+			(at 187.96 153.67 180)
 			(uuid "bf02806c-db17-4a7a-86e5-b3ede57776b2")
 			(effects
 				(font
@@ -21443,7 +21443,7 @@
 			)
 		)
 		(pin "MCLK" input
-			(at 187.96 153.67 180)
+			(at 187.96 156.21 180)
 			(uuid "5358a3b1-e716-4be4-b8c2-17ec81bed560")
 			(effects
 				(font
@@ -21453,7 +21453,7 @@
 			)
 		)
 		(pin "LRCK" bidirectional
-			(at 187.96 156.21 180)
+			(at 187.96 158.75 180)
 			(uuid "bb259f64-35a5-4ae0-aa7f-0890a239f511")
 			(effects
 				(font
@@ -21463,7 +21463,7 @@
 			)
 		)
 		(pin "FAULTZ" input
-			(at 205.74 151.13 0)
+			(at 205.74 153.67 0)
 			(uuid "b089bffa-e3c2-4046-b849-b2cdc6f5739f")
 			(effects
 				(font
@@ -21473,23 +21473,13 @@
 			)
 		)
 		(pin "MUTE" input
-			(at 205.74 153.67 0)
+			(at 205.74 156.21 0)
 			(uuid "75e9e0cd-dac0-4f3d-8216-f6d4e8adad0c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "ASDOUT" output
-			(at 187.96 158.75 180)
-			(uuid "c3bde194-14f8-4bb7-a391-210bd126fef0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "SCLK" bidirectional
