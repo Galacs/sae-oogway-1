@@ -286,7 +286,29 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
+    "netclass_assignments": {
+      "Net-(J1-DET)": [
+        "SDIO"
+      ],
+      "Net-(U4-GPIO33)": [
+        "SDIO"
+      ],
+      "Net-(U4-GPIO34)": [
+        "SDIO"
+      ],
+      "Net-(U4-GPIO35)": [
+        "SDIO"
+      ],
+      "Net-(U4-GPIO36)": [
+        "SDIO"
+      ],
+      "Net-(U4-GPIO37)": [
+        "SDIO"
+      ],
+      "Net-(U4-SPICLK_P{slash}GPIO47)": [
+        "SDIO"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
