@@ -1142,12 +1142,6 @@
 		(uuid "b508d9a4-171d-454c-a848-9b21796a1130")
 	)
 	(junction
-		(at 203.2 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb23ecf8-7b3c-4d13-b65f-01a1f2b42c3b")
-	)
-	(junction
 		(at 246.38 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1182,6 +1176,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f701c59a-a137-4834-9df8-b8fd59e3d5e8")
+	)
+	(no_connect
+		(at 203.2 111.76)
+		(uuid "27278946-4f94-4754-bacb-af67bcba4a8a")
 	)
 	(wire
 		(pts
@@ -1555,16 +1553,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 113.03) (xy 205.74 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afd3442d-d4ee-4027-baaa-4c3f75b76ac7")
-	)
-	(wire
-		(pts
 			(xy 238.76 73.66) (xy 238.76 74.93)
 		)
 		(stroke
@@ -1675,16 +1663,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 114.3) (xy 203.2 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e10ed05c-c96a-4bcd-89f6-f1a3a17e7259")
-	)
-	(wire
-		(pts
 			(xy 195.58 54.61) (xy 190.5 54.61)
 		)
 		(stroke
@@ -1762,16 +1740,6 @@
 			(type default)
 		)
 		(uuid "f87d59f2-8bbc-4060-93d2-a4e26b77ad54")
-	)
-	(wire
-		(pts
-			(xy 203.2 111.76) (xy 203.2 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9038860-92d6-4def-ba97-b9fc5f79a848")
 	)
 	(hierarchical_label "FSYNC"
 		(shape bidirectional)
@@ -2057,6 +2025,86 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 205.74 113.03 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0b4def04-99e3-457a-8f3b-057c25247b1e")
+		(property "Reference" "#PWR0112"
+			(at 205.74 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.962 115.062 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c423364-7228-4022-9a30-1142edfec540")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/ef7e3d26-e67e-48f0-a78b-06662bc24c87"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 224.79 114.3 0)
 		(mirror y)
 		(unit 1)
@@ -2207,85 +2255,6 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/ef7e3d26-e67e-48f0-a78b-06662bc24c87"
 					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 203.2 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "24bab897-f565-4c58-9eb6-5d6786566342")
-		(property "Reference" "#PWR087"
-			(at 203.2 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.978 116.332 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5fc4e9f4-d192-48f5-8bc6-fd2f78b25d50")
-		)
-		(instances
-			(project "sae-oogway-1"
-				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/ef7e3d26-e67e-48f0-a78b-06662bc24c87"
-					(reference "#PWR087")
 					(unit 1)
 				)
 			)
