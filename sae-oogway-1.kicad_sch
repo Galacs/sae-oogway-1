@@ -7203,6 +7203,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 158.75) (xy 209.55 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f4ca01a-dea1-42ff-b3db-4113268feda3")
+	)
+	(wire
+		(pts
 			(xy 68.58 157.48) (xy 71.12 157.48)
 		)
 		(stroke
@@ -7890,6 +7900,16 @@
 			(type default)
 		)
 		(uuid "736b4964-aae9-427f-9831-bc8973d116f2")
+	)
+	(wire
+		(pts
+			(xy 198.12 161.29) (xy 209.55 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73a53ab8-8434-4daa-9ff7-e83c6535b60f")
 	)
 	(wire
 		(pts
@@ -9322,6 +9342,16 @@
 		(uuid "9058800e-1b02-4886-b91a-db0272122251")
 	)
 	(label "SCL"
+		(at 201.93 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "923f2e4e-834e-4664-87ba-98ac1624ee43")
+	)
+	(label "SCL"
 		(at 280.67 27.94 180)
 		(effects
 			(font
@@ -9380,6 +9410,16 @@
 			(justify left bottom)
 		)
 		(uuid "e474427f-d9e6-4f88-8ceb-5c2ec096d962")
+	)
+	(label "SDA"
+		(at 201.93 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2c3f181-f9ac-4272-86bf-754803a9dbf5")
 	)
 	(label "CHIP_PU"
 		(at 158.75 161.29 180)
@@ -21462,7 +21502,7 @@
 		)
 	)
 	(sheet
-		(at 187.96 151.13)
+		(at 180.34 151.13)
 		(size 17.78 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21478,7 +21518,7 @@
 		)
 		(uuid "a63978e6-053f-419c-8aec-8c40e41a2796")
 		(property "Sheetname" "Audio"
-			(at 187.96 150.4184 0)
+			(at 180.34 150.4184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21489,7 +21529,7 @@
 			)
 		)
 		(property "Sheetfile" "amp.kicad_sch"
-			(at 187.96 164.4146 0)
+			(at 180.34 164.4146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21501,7 +21541,7 @@
 			)
 		)
 		(pin "DSDIN" input
-			(at 187.96 153.67 180)
+			(at 180.34 153.67 180)
 			(uuid "bf02806c-db17-4a7a-86e5-b3ede57776b2")
 			(effects
 				(font
@@ -21511,7 +21551,7 @@
 			)
 		)
 		(pin "MCLK" input
-			(at 187.96 156.21 180)
+			(at 180.34 156.21 180)
 			(uuid "5358a3b1-e716-4be4-b8c2-17ec81bed560")
 			(effects
 				(font
@@ -21521,7 +21561,7 @@
 			)
 		)
 		(pin "LRCK" bidirectional
-			(at 187.96 158.75 180)
+			(at 180.34 158.75 180)
 			(uuid "bb259f64-35a5-4ae0-aa7f-0890a239f511")
 			(effects
 				(font
@@ -21531,7 +21571,7 @@
 			)
 		)
 		(pin "FAULTZ" input
-			(at 205.74 153.67 0)
+			(at 198.12 153.67 0)
 			(uuid "b089bffa-e3c2-4046-b849-b2cdc6f5739f")
 			(effects
 				(font
@@ -21541,7 +21581,7 @@
 			)
 		)
 		(pin "MUTE" input
-			(at 205.74 156.21 0)
+			(at 198.12 156.21 0)
 			(uuid "75e9e0cd-dac0-4f3d-8216-f6d4e8adad0c")
 			(effects
 				(font
@@ -21551,13 +21591,33 @@
 			)
 		)
 		(pin "SCLK" bidirectional
-			(at 187.96 161.29 180)
+			(at 180.34 161.29 180)
 			(uuid "996c0318-53eb-408d-9652-a66ef5a0c0d9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 198.12 158.75 0)
+			(uuid "ecbe89ff-ce4c-4609-94ae-71a154f4d31a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 198.12 161.29 0)
+			(uuid "80ea9b61-6d17-47b1-a78e-2fdccbfec55e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
