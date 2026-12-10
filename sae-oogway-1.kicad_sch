@@ -11792,7 +11792,7 @@
 		(dnp no)
 		(uuid "242da059-66d7-4526-a007-dc79e1b10cf6")
 		(property "Reference" "TP6"
-			(at 271.018 94.488 0)
+			(at 270.51 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
