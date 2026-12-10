@@ -8182,7 +8182,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics "
+		(property "Manufacturer" "Murata"
 			(at 45.72 60.96 0)
 			(hide yes)
 			(show_name no)
