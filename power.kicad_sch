@@ -3677,6 +3677,12 @@
 		(uuid "e21c4e4b-b45a-4592-a706-01a58d187e88")
 	)
 	(junction
+		(at 222.25 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4ac129e-87c0-485d-a981-745da18be245")
+	)
+	(junction
 		(at 30.48 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3824,6 +3830,16 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 50.8) (xy 228.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1240a4a4-0de1-4b75-baa0-ac9192e1dfd1")
+	)
+	(wire
+		(pts
 			(xy 30.48 50.8) (xy 30.48 52.07)
 		)
 		(stroke
@@ -3944,7 +3960,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 50.8) (xy 228.6 50.8)
+			(xy 212.09 50.8) (xy 222.25 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6850,6 +6866,85 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/93983360-6322-4e3e-8b7d-ab48b6f796c9"
 					(reference "C60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 222.25 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2da172cd-e6c0-4e6f-892c-c2381e47138b")
+		(property "Reference" "#FLG08"
+			(at 222.25 48.895 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 222.25 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 222.25 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 222.25 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2bb32d1d-3da4-4466-87a7-38267fcf31c4")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/93983360-6322-4e3e-8b7d-ab48b6f796c9"
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
