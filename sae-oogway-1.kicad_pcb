@@ -1626,7 +1626,7 @@
 			(uuid "badff0ca-3558-4983-8a47-9cdc61ded3fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6740,7 +6740,7 @@
 			(uuid "23a556ac-0cad-4fa0-9b27-9064159ca728")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.6x2.56mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16619,7 +16619,7 @@
 			(uuid "130289be-2b38-4ab8-a387-85c65f0a12b4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.6x2.56mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35003,15 +35003,15 @@
 			(uuid "4b23e0a5-9f6d-4663-956d-88be3abaf21a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-28-1EP_4x4mm_P0.45mm_EP2.6x2.6mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-28-1EP_4x4mm_P0.4mm_EP2.4x2.4mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1.125 1.125 1.125)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
 	)
@@ -42293,7 +42293,6 @@
 		)
 		(embedded_fonts no)
 		(model "/home/galacs/glcs-kicad-libraries/3dmodels/GLCS.3dshapes/MicroSD_Socket.STEP"
-			(opacity 0.7400)
 			(offset
 				(xyz 0 -5.35 0)
 			)
@@ -45007,7 +45006,7 @@
 			(uuid "6aa71019-f7df-428f-a480-6c00c29aa303")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-10-1EP_2.6x2.6mm_P0.5mm_EP1.3x2.2mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/ST_DFN-10-1EP_3x3mm_P0.5mm_EP0.62x0.98mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53207,7 +53206,7 @@
 			(uuid "9753f1c5-ddb3-4285-b023-463029811569")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/Texas_PWSON-N6.step"
+		(model "/home/galacs/glcs-kicad-libraries/3dmodels/GLCS.3dshapes/HDC2080DMBR.STEP"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53215,7 +53214,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 90 -180 90)
 			)
 		)
 	)
