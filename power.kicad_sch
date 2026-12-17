@@ -1724,176 +1724,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:Jumper_2_Small_Bridged"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(jumper_pin_groups
-				("1" "2")
-			)
-			(property "Reference" "JP1"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Jumper_2_Small_Bridged"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Jumper, 2-pole, small symbol, bridged"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Jumper_2_Small_Bridged_0_0"
-				(circle
-					(center -1.016 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.016 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Jumper_2_Small_Bridged_0_1"
-				(arc
-					(start -0.762 0.254)
-					(mid 0 0.5696)
-					(end 0.762 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Jumper_2_Small_Bridged_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.27)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Jumper:Jumper_2_Small_Open"
 			(pin_numbers
 				(hide yes)
@@ -3545,12 +3375,6 @@
 		(uuid "56aad560-558d-4fe4-9bd0-0d7f41f63855")
 	)
 	(junction
-		(at 90.17 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "57eb1073-ba2a-44a3-8ef7-0cf72c9b9448")
-	)
-	(junction
 		(at 199.39 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3766,7 +3590,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 50.8) (xy 93.98 50.8)
+			(xy 88.9 50.8) (xy 104.14 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3776,7 +3600,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 60.96) (xy 101.6 60.96)
+			(xy 97.79 60.96) (xy 99.06 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3983,16 +3807,6 @@
 			(type default)
 		)
 		(uuid "2a37ee76-c14b-4ebc-bde4-72eea43b5eea")
-	)
-	(wire
-		(pts
-			(xy 99.06 50.8) (xy 104.14 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c8798e8-d685-467c-923b-11006e10d4c1")
 	)
 	(wire
 		(pts
@@ -4506,7 +4320,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 59.69) (xy 101.6 60.96)
+			(xy 99.06 59.69) (xy 99.06 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4913,16 +4727,6 @@
 			(type default)
 		)
 		(uuid "d09d27f9-f98d-4aef-9ec0-039f193335ec")
-	)
-	(wire
-		(pts
-			(xy 90.17 60.96) (xy 91.44 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d68c2121-8a57-4123-b028-0dc2235e8716")
 	)
 	(wire
 		(pts
@@ -7426,86 +7230,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Small_Bridged")
-		(at 96.52 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "540becf0-aa79-4793-99c5-e903d979d68e")
-		(property "Reference" "JP1"
-			(at 96.52 48.768 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Small_Bridged"
-			(at 96.52 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, small symbol, bridged"
-			(at 96.52 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "737f660e-4be7-41fe-860d-09209dd7d34e")
-		)
-		(pin "1"
-			(uuid "1bfcfe0c-866c-4e8c-8fb6-30708a9b5764")
-		)
-		(instances
-			(project "sae-oogway-1"
-				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/93983360-6322-4e3e-8b7d-ab48b6f796c9"
-					(reference "JP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 158.75 72.39 0)
 		(unit 1)
@@ -7578,85 +7302,6 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/93983360-6322-4e3e-8b7d-ab48b6f796c9"
 					(reference "#PWR0131")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 90.17 60.96 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5da5a34c-3c86-47b1-8c9f-247f0ba04195")
-		(property "Reference" "TP13"
-			(at 88.138 66.548 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 87.63 62.9921 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 85.09 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 90.17 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "49a98144-81f5-475e-9003-be2d0a9a0ae8")
-		)
-		(instances
-			(project "sae-oogway-1"
-				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b/93983360-6322-4e3e-8b7d-ab48b6f796c9"
-					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -7868,7 +7513,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 101.6 59.69 0)
+		(at 99.06 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7878,7 +7523,7 @@
 		(dnp no)
 		(uuid "67062c58-f822-4f09-8ca8-77efd6c19fcb")
 		(property "Reference" "#PWR0123"
-			(at 101.6 63.5 0)
+			(at 99.06 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7889,7 +7534,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 98.044 56.134 0)
+			(at 95.504 56.134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7899,7 +7544,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 59.69 0)
+			(at 99.06 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7910,7 +7555,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 59.69 0)
+			(at 99.06 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7921,7 +7566,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 101.6 59.69 0)
+			(at 99.06 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11586,7 +11231,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 95.25 60.96 270)
+		(at 93.98 60.96 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11597,7 +11242,7 @@
 		(dnp no)
 		(uuid "c8d8d185-3ada-41a4-9712-e9fe726b4c46")
 		(property "Reference" "R45"
-			(at 97.79 63.5 90)
+			(at 96.52 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11607,7 +11252,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 97.79 66.04 90)
+			(at 96.52 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11617,7 +11262,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 95.25 62.738 90)
+			(at 93.98 62.738 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11628,7 +11273,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 60.96 0)
+			(at 93.98 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11639,7 +11284,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 95.25 60.96 0)
+			(at 93.98 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11650,7 +11295,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 95.25 60.96 90)
+			(at 93.98 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11661,7 +11306,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C25744"
-			(at 95.25 60.96 90)
+			(at 93.98 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11672,7 +11317,7 @@
 			)
 		)
 		(property "Manufacturer" "Uniroyal Elec"
-			(at 95.25 60.96 90)
+			(at 93.98 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11683,7 +11328,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at 95.25 60.96 90)
+			(at 93.98 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11694,7 +11339,7 @@
 			)
 		)
 		(property "KLC_S3.3" ""
-			(at 95.25 60.96 0)
+			(at 93.98 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11705,7 +11350,7 @@
 			)
 		)
 		(property "KLC_S4.1" ""
-			(at 95.25 60.96 0)
+			(at 93.98 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
