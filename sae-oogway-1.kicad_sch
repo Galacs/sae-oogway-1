@@ -6413,8 +6413,8 @@
 		)
 	)
 	(rectangle
-		(start 124.46 139.7)
-		(end 43.18 194.31)
+		(start 35.56 139.7)
+		(end 124.46 194.31)
 		(stroke
 			(width 0)
 			(type dash)
@@ -6855,7 +6855,7 @@
 		(uuid "69a369c1-7204-4be2-93f9-4cee09ef330f")
 	)
 	(junction
-		(at 46.99 176.53)
+		(at 49.53 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "73acd918-4b70-43c0-a871-b34027e30ad7")
@@ -6949,6 +6949,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b56e54cd-4f19-47c6-aa75-a980c6d5b5ea")
+	)
+	(junction
+		(at 43.18 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bde1179d-25ef-44ad-aed5-fd0e7ce05fa1")
 	)
 	(junction
 		(at 92.71 21.59)
@@ -7476,7 +7482,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 176.53) (xy 46.99 179.07)
+			(xy 49.53 176.53) (xy 49.53 179.07)
 		)
 		(stroke
 			(width 0)
@@ -7866,7 +7872,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 173.99) (xy 46.99 176.53)
+			(xy 41.91 175.26) (xy 41.91 176.53)
 		)
 		(stroke
 			(width 0)
@@ -8086,6 +8092,16 @@
 	)
 	(wire
 		(pts
+			(xy 41.91 176.53) (xy 43.18 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ea613dc-3949-45da-bc77-16098c528be8")
+	)
+	(wire
+		(pts
 			(xy 262.89 152.4) (xy 262.89 156.21)
 		)
 		(stroke
@@ -8093,6 +8109,16 @@
 			(type default)
 		)
 		(uuid "4f50d957-248d-49d2-912a-d3b45c15411c")
+	)
+	(wire
+		(pts
+			(xy 43.18 176.53) (xy 49.53 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "512f1a65-d62b-4395-a45e-d1c88b520980")
 	)
 	(wire
 		(pts
@@ -8146,7 +8172,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 176.53) (xy 46.99 176.53)
+			(xy 76.2 176.53) (xy 49.53 176.53)
 		)
 		(stroke
 			(width 0)
@@ -8433,6 +8459,16 @@
 			(type default)
 		)
 		(uuid "6e10270b-c07e-442c-8abe-f7135869c5a8")
+	)
+	(wire
+		(pts
+			(xy 43.18 179.07) (xy 43.18 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f55035f-7a32-40df-b878-9cfbb5d3f56f")
 	)
 	(wire
 		(pts
@@ -8783,6 +8819,16 @@
 			(type default)
 		)
 		(uuid "900eea46-944f-47e2-a413-5393cc2fd615")
+	)
+	(wire
+		(pts
+			(xy 43.18 186.69) (xy 43.18 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90cc18c3-37da-4c8e-9a1b-1981eb27f5c0")
 	)
 	(wire
 		(pts
@@ -9316,7 +9362,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 186.69) (xy 46.99 187.96)
+			(xy 49.53 186.69) (xy 49.53 187.96)
 		)
 		(stroke
 			(width 0)
@@ -11090,7 +11136,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 46.99 173.99 0)
+		(at 41.91 175.26 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -11102,7 +11148,7 @@
 		(fields_autoplaced yes)
 		(uuid "099da599-e758-4424-aff1-103c375369f5")
 		(property "Reference" "#PWR04"
-			(at 46.99 177.8 0)
+			(at 41.91 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11113,7 +11159,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 46.99 168.91 0)
+			(at 41.91 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11123,7 +11169,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 173.99 0)
+			(at 41.91 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11134,7 +11180,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 173.99 0)
+			(at 41.91 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11145,7 +11191,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 46.99 173.99 0)
+			(at 41.91 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13998,7 +14044,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 46.99 187.96 0)
+		(at 49.53 187.96 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -14009,7 +14055,7 @@
 		(dnp no)
 		(uuid "41700235-8481-42ee-b1be-01c7c865132d")
 		(property "Reference" "#PWR05"
-			(at 46.99 194.31 0)
+			(at 49.53 194.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14020,7 +14066,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 51.562 189.738 0)
+			(at 54.102 189.738 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14031,7 +14077,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 187.96 0)
+			(at 49.53 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14042,7 +14088,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 187.96 0)
+			(at 49.53 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14053,7 +14099,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 46.99 187.96 0)
+			(at 49.53 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15556,7 +15602,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 46.99 182.88 0)
+		(at 49.53 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15566,7 +15612,7 @@
 		(dnp no)
 		(uuid "5a807e19-828a-40d8-83bf-a9ed82d6b639")
 		(property "Reference" "C2"
-			(at 48.26 178.308 0)
+			(at 48.26 171.958 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15577,7 +15623,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 48.26 180.594 0)
+			(at 48.26 174.244 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15588,7 +15634,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 47.9552 186.69 0)
+			(at 50.4952 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15599,7 +15645,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 182.88 0)
+			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15610,7 +15656,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 46.99 182.88 0)
+			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15621,7 +15667,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 46.99 182.88 0)
+			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15632,7 +15678,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C52923"
-			(at 46.99 182.88 0)
+			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15643,7 +15689,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 46.99 182.88 0)
+			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15654,7 +15700,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
-			(at 46.99 182.88 0)
+			(at 49.53 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22589,6 +22635,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 43.18 182.88 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d187b4c3-6768-4fd6-967b-9cb3964d5a6b")
+		(property "Reference" "C85"
+			(at 41.402 177.546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 41.402 180.086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 42.2148 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 43.18 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics "
+			(at 43.18 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL05A106MQ5NUNC"
+			(at 43.18 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 43.18 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C15525"
+			(at 43.18 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abc19118-41d2-45cc-81aa-fbcb57530295")
+		)
+		(pin "2"
+			(uuid "75a9b659-d102-4eb9-b585-56956ac054aa")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "C85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 138.43 180.34 90)
 		(unit 1)
@@ -23347,6 +23519,85 @@
 			(project "sae-oogway-1"
 				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 187.96 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbac74bb-2df1-4fd0-aafc-fa62615e10fc")
+		(property "Reference" "#PWR0144"
+			(at 43.18 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 47.752 189.738 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a0e37f6-de95-4447-8157-701cad57527a")
+		)
+		(instances
+			(project "sae-oogway-1"
+				(path "/ec14441c-cf5e-419b-a088-58aa393ad66b"
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
