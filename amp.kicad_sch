@@ -6552,7 +6552,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.44 63.8048 0)
 			(hide yes)
 			(show_name no)
@@ -6596,7 +6596,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 214.63 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6618,7 +6618,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 214.63 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7083,7 +7083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.44 84.1248 0)
 			(hide yes)
 			(show_name no)
@@ -7127,7 +7127,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 214.63 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7149,7 +7149,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 214.63 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8066,7 +8066,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 194.0052 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8110,7 +8110,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 193.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8132,7 +8132,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 193.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8316,7 +8316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 188.9252 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -8360,7 +8360,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 187.96 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -8382,7 +8382,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 187.96 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10698,7 +10698,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.44 124.7648 0)
 			(hide yes)
 			(show_name no)
@@ -10742,7 +10742,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 214.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10764,7 +10764,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 214.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -11727,7 +11727,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 178.7652 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -11771,7 +11771,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 177.8 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11793,7 +11793,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 177.8 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12748,7 +12748,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 183.8452 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -12792,7 +12792,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 182.88 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -12814,7 +12814,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 182.88 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13032,7 +13032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 173.6852 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13076,7 +13076,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 172.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13098,7 +13098,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 172.72 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14016,7 +14016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.44 104.4448 0)
 			(hide yes)
 			(show_name no)
@@ -14060,7 +14060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
+		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
 			(at 214.63 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14082,7 +14082,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C16772"
+		(property "JLCPCB Part #" "C21120"
 			(at 214.63 105.41 0)
 			(hide yes)
 			(show_name no)
