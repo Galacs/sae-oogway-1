@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(general
-		(thickness 1.6062)
+		(thickness 1.6234)
 		(legacy_teardrops no)
 	)
 	(paper "A4")
@@ -11,6 +11,8 @@
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
 		(6 "In2.Cu" signal)
+		(8 "In3.Cu" signal)
+		(10 "In4.Cu" signal)
 		(2 "B.Cu" signal)
 		(11 "B.Adhes" user "B.Adhesive")
 		(13 "F.Paste" user)
@@ -45,9 +47,9 @@
 			(layer "dielectric 1"
 				(type "prepreg")
 				(color "FR4 natural")
-				(thickness 0.2104)
-				(material "7628")
-				(epsilon_r 4.4)
+				(thickness 0.0994)
+				(material "3313")
+				(epsilon_r 4.1)
 				(loss_tangent 0)
 			)
 			(layer "In1.Cu"
@@ -57,7 +59,7 @@
 			(layer "dielectric 2"
 				(type "core")
 				(color "FR4 natural")
-				(thickness 1.065)
+				(thickness 0.55)
 				(material "FR4")
 				(epsilon_r 4.6)
 				(loss_tangent 0.02)
@@ -69,14 +71,36 @@
 			(layer "dielectric 3"
 				(type "prepreg")
 				(color "FR4 natural")
-				(thickness 0.2104)
-				(material "7628")
-				(epsilon_r 4.4)
+				(thickness 0.1088)
+				(material "2116")
+				(epsilon_r 4.16)
 				(loss_tangent 0)
+			)
+			(layer "In3.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 4"
+				(type "core")
+				(thickness 0.55)
+				(material "FR4")
+				(epsilon_r 4.6)
+				(loss_tangent 0.02)
+			)
+			(layer "In4.Cu"
+				(type "copper")
+				(thickness 0.0152)
+			)
+			(layer "dielectric 5"
+				(type "prepreg")
+				(thickness 0.1)
+				(material "3313")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
 			)
 			(layer "B.Cu"
 				(type "copper")
-				(thickness 0.035)
+				(thickness 0.0994)
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
@@ -107,6 +131,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -21431,7 +21456,7 @@
 	(footprint "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "6745015e-4c2c-499b-911b-dedd3299dd26")
-		(at 203.25 87 -90)
+		(at 204 87.5 -90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
 		(property "Reference" "J4"
@@ -51707,7 +51732,7 @@
 	(footprint "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "f31f72d3-9386-40e1-901f-a8379660557d")
-		(at 168.5 89.5 90)
+		(at 167.5 89.75 90)
 		(descr "JST XH series connector, B2B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
 		(property "Reference" "J5"
