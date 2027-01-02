@@ -3816,7 +3816,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 2.54 180)
+					(at 33.02 0 180)
 					(length 2.54)
 					(name "GPIO7/ADC1_CH6"
 						(effects
@@ -3834,7 +3834,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 33.02 0 180)
+					(at 33.02 2.54 180)
 					(length 2.54)
 					(name "GPIO8/ADC1_CH7"
 						(effects

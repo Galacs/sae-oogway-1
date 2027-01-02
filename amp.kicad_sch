@@ -9386,7 +9386,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 232.1052 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9430,7 +9430,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+		(property "Manufacturer Part Number" "CL21B105KBFNNNE"
 			(at 231.14 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9452,7 +9452,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C52923"
+		(property "JLCPCB Part #" "C28323"
 			(at 231.14 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11852,7 +11852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 232.1052 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -11896,7 +11896,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+		(property "Manufacturer Part Number" "CL21B105KBFNNNE"
 			(at 231.14 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -11918,7 +11918,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C52923"
+		(property "JLCPCB Part #" "C28323"
 			(at 231.14 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -13157,7 +13157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 232.1052 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13201,7 +13201,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+		(property "Manufacturer Part Number" "CL21B105KBFNNNE"
 			(at 231.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13223,7 +13223,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C52923"
+		(property "JLCPCB Part #" "C28323"
 			(at 231.14 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13892,7 +13892,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 232.1052 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -13936,7 +13936,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
+		(property "Manufacturer Part Number" "CL21B105KBFNNNE"
 			(at 231.14 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13958,7 +13958,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C52923"
+		(property "JLCPCB Part #" "C28323"
 			(at 231.14 130.81 0)
 			(hide yes)
 			(show_name no)
