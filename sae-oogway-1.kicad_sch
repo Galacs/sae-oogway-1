@@ -7045,10 +7045,6 @@
 		(uuid "898c9879-c8c9-49bd-85e4-c1da307ee601")
 	)
 	(no_connect
-		(at 62.23 72.39)
-		(uuid "971b9ac0-2b59-43be-a663-7b59a0e7d0c9")
-	)
-	(no_connect
 		(at 62.23 95.25)
 		(uuid "a131a0d7-bfee-4b9d-b5dc-bddd0702d9e6")
 	)
@@ -7615,6 +7611,16 @@
 			(type default)
 		)
 		(uuid "272bbcf2-4710-4547-9cc2-ee5e8a109ecf")
+	)
+	(wire
+		(pts
+			(xy 62.23 72.39) (xy 55.88 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "289f3c39-4630-4287-a435-8267ba7fdb7c")
 	)
 	(wire
 		(pts
@@ -8878,16 +8884,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 87.63) (xy 139.7 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94cb1314-4212-43aa-886f-f1027cb4dcd7")
-	)
-	(wire
-		(pts
 			(xy 36.83 45.72) (xy 39.37 45.72)
 		)
 		(stroke
@@ -8955,6 +8951,16 @@
 			(type default)
 		)
 		(uuid "9c221fb8-37df-463e-9e6e-308f630c1b31")
+	)
+	(wire
+		(pts
+			(xy 128.27 87.63) (xy 139.7 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e5bae56-ea21-4dd8-a17c-4343dce146f5")
 	)
 	(wire
 		(pts
@@ -10008,7 +10014,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 69.85) (xy 62.23 69.85)
+			(xy 55.88 69.85) (xy 62.23 69.85)
 		)
 		(stroke
 			(width 0)
@@ -10447,7 +10453,7 @@
 		(uuid "7b1e64f4-57ee-4ca0-a460-e9916b563d54")
 	)
 	(label "AUX"
-		(at 57.15 69.85 0)
+		(at 55.88 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10586,16 +10592,6 @@
 		)
 		(uuid "b2c5e760-34ed-4558-b951-d53d1ff77ab5")
 	)
-	(label "MUTE"
-		(at 139.7 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b8bee19a-cd58-4547-9f2a-891acc342d7a")
-	)
 	(label "FAULTZ"
 		(at 196.85 153.67 180)
 		(effects
@@ -10696,6 +10692,16 @@
 		)
 		(uuid "da54c103-857b-4f37-84c9-fbb0e09bc0a0")
 	)
+	(label "MUTE"
+		(at 55.88 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfc89917-5fe7-42bb-9415-6ecf40c0c137")
+	)
 	(label "I2S0_MCLK"
 		(at 158.75 156.21 0)
 		(effects
@@ -10755,6 +10761,30 @@
 			(justify right bottom)
 		)
 		(uuid "faf3a601-d915-4c3b-b085-c68c69c7768b")
+	)
+	(global_label "ILM1"
+		(shape input)
+		(at 139.7 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce8cf786-4e3e-44e0-9976-e336eb29fb83")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.979 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(rule_area
 		(exclude_from_sim no)
