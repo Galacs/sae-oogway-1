@@ -7206,7 +7206,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 71.4248 0)
 			(hide yes)
 			(show_name no)
@@ -7239,7 +7239,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7250,7 +7250,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+		(property "Manufacturer Part Number" "CL05A106MQ5NUNC"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7272,7 +7272,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C440198"
+		(property "JLCPCB Part #" "C15525"
 			(at 172.72 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -10574,7 +10574,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10607,7 +10607,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 182.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10618,7 +10618,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+		(property "Manufacturer Part Number" "CL05A106MQ5NUNC"
 			(at 182.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10640,7 +10640,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C440198"
+		(property "JLCPCB Part #" "C15525"
 			(at 182.88 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10945,7 +10945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.88 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10978,7 +10978,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 182.88 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -10989,7 +10989,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+		(property "Manufacturer Part Number" "CL05A106MQ5NUNC"
 			(at 182.88 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11011,7 +11011,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C440198"
+		(property "JLCPCB Part #" "C15525"
 			(at 182.88 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -11523,7 +11523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 63.8048 0)
 			(hide yes)
 			(show_name no)
@@ -11556,7 +11556,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11567,7 +11567,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+		(property "Manufacturer Part Number" "CL05A106MQ5NUNC"
 			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11589,7 +11589,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C440198"
+		(property "JLCPCB Part #" "C15525"
 			(at 172.72 64.77 0)
 			(hide yes)
 			(show_name no)
