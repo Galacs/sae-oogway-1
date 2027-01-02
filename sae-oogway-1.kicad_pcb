@@ -5428,11 +5428,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "1748ff28-0677-4042-8023-872a3c0cd7cd")
-		(at 68.085 139.375)
+		(at 35.5 153.25 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C17"
-			(at 0 -1.16 0)
+			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(uuid "01cb0d57-a2a3-48bd-9584-6ad493cd40fd")
 			(effects
@@ -5443,7 +5443,7 @@
 			)
 		)
 		(property "Value" "0u1"
-			(at 0 1.16 0)
+			(at 0 1.16 90)
 			(layer "F.Fab")
 			(uuid "5413e115-7ea0-4ea0-bb04-f2831c782499")
 			(effects
@@ -5454,7 +5454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f73efe22-58a0-481b-b783-7e21fb3f672d")
@@ -5465,7 +5465,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a1e51c83-6493-477d-9d2d-4b5ec1191ca3")
@@ -5476,7 +5476,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "37fa4705-5fbe-45d8-8705-bb91f329f277")
@@ -5488,7 +5488,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5501,7 +5501,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05B104KB54PNC"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5514,7 +5514,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5527,7 +5527,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C307331"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -5594,7 +5594,7 @@
 			(uuid "9bb46da0-6bb2-42ce-92fa-2dc5edbc8b1c")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "65be883f-38df-4583-a7ec-a31507842a8d")
 			(effects
@@ -5605,7 +5605,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -5614,7 +5614,7 @@
 			(uuid "511e03e5-27e6-4972-bdc6-17c87768ea3f")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20548,7 +20548,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "61f5ec7f-a4cc-44b5-ae88-4cbd6d8a185d")
-		(at 46.875 153.705)
+		(at 46.75 163.45)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID2"
@@ -20876,7 +20876,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "637d8dfc-8978-4a84-a310-b58673f7e7b5")
-		(at 46.875 150.155)
+		(at 46.75 159.9)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID1"
@@ -25169,7 +25169,7 @@
 	(footprint "MountingHole:ToolingHole_1.152mm"
 		(layer "F.Cu")
 		(uuid "7b629f55-c437-414d-9e59-74372101d9dd")
-		(at 68.515 143.555)
+		(at 49.75 159.35)
 		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
 		(tags "mounting")
 		(property "Reference" "H1"
@@ -25289,13 +25289,13 @@
 			)
 			(polygon
 				(pts
-					(xy 69.215 143.555) (xy 69.194659 143.387479) (xy 69.134819 143.229694) (xy 69.038958 143.090814)
-					(xy 68.912645 142.978911) (xy 68.763223 142.900489) (xy 68.599376 142.860104) (xy 68.430624 142.860104)
-					(xy 68.266777 142.900489) (xy 68.117355 142.978911) (xy 67.991042 143.090814) (xy 67.895181 143.229694)
-					(xy 67.835341 143.387479) (xy 67.815 143.555) (xy 67.835341 143.722521) (xy 67.895181 143.880306)
-					(xy 67.991042 144.019186) (xy 68.117355 144.131089) (xy 68.266777 144.209511) (xy 68.430624 144.249896)
-					(xy 68.599376 144.249896) (xy 68.763223 144.209511) (xy 68.912645 144.131089) (xy 69.038958 144.019186)
-					(xy 69.134819 143.880306) (xy 69.194659 143.722521)
+					(xy 50.45 159.35) (xy 50.429659 159.182479) (xy 50.369819 159.024694) (xy 50.273958 158.885814)
+					(xy 50.147645 158.773911) (xy 49.998223 158.695489) (xy 49.834376 158.655104) (xy 49.665624 158.655104)
+					(xy 49.501777 158.695489) (xy 49.352355 158.773911) (xy 49.226042 158.885814) (xy 49.130181 159.024694)
+					(xy 49.070341 159.182479) (xy 49.05 159.35) (xy 49.070341 159.517521) (xy 49.130181 159.675306)
+					(xy 49.226042 159.814186) (xy 49.352355 159.926089) (xy 49.501777 160.004511) (xy 49.665624 160.044896)
+					(xy 49.834376 160.044896) (xy 49.998223 160.004511) (xy 50.147645 159.926089) (xy 50.273958 159.814186)
+					(xy 50.369819 159.675306) (xy 50.429659 159.517521)
 				)
 			)
 		)
@@ -29327,11 +29327,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "8c065b06-16a4-48fc-a0eb-38dcc72200d5")
-		(at 51.235 137.435)
+		(at 82 160.5 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R18"
-			(at 0 -1.17 0)
+			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(uuid "800a5ddc-9f5c-4831-9925-95d484c1a200")
 			(effects
@@ -29342,7 +29342,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.17 0)
+			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "a70b95d6-1c29-48d2-a5b2-a785d34b9e11")
 			(effects
@@ -29353,7 +29353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "edea744c-932c-4b4d-9e06-083f1ec23181")
@@ -29364,7 +29364,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2556ca99-6d9e-4fe7-8bba-06a61a09aa11")
@@ -29375,7 +29375,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "3072987f-e4c2-4228-be5b-c7db7bbc7164")
@@ -29387,7 +29387,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29400,7 +29400,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C25744"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29413,7 +29413,7 @@
 			)
 		)
 		(property "Manufacturer" "Uniroyal Elec"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29426,7 +29426,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29493,7 +29493,7 @@
 			(uuid "67424081-0c38-48fb-9b4b-a75e9b55a0d5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "8526a7f8-d507-4366-90a4-ea16f953433b")
 			(effects
@@ -29504,7 +29504,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -29513,7 +29513,7 @@
 			(uuid "fdd81940-90d8-4818-9f94-6b3c118ac7c9")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -31140,11 +31140,11 @@
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "918691b6-6bed-41b8-8d65-9be574132d4c")
-		(at 42.505 147.385)
+		(at 82 166 90)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at 0 -1.17 0)
+			(at 0 -1.17 90)
 			(layer "F.SilkS")
 			(uuid "85ad8bbd-2baf-43b2-b155-95db76b477e0")
 			(effects
@@ -31155,7 +31155,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.17 0)
+			(at 0 1.17 90)
 			(layer "F.Fab")
 			(uuid "b7350780-6bb1-4696-9757-d5ee85f2e959")
 			(effects
@@ -31166,7 +31166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "58f6b9c0-27ed-483e-aecb-c3b0e547ffdc")
@@ -31177,7 +31177,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c0e636cf-9a67-4916-9656-a50e66038d80")
@@ -31188,7 +31188,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "fc13e19f-97d1-4c5e-b4d1-6e859675a210")
@@ -31200,7 +31200,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -31213,7 +31213,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C25744"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -31226,7 +31226,7 @@
 			)
 		)
 		(property "Manufacturer" "Uniroyal Elec"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -31239,7 +31239,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF1002TCE"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -31306,7 +31306,7 @@
 			(uuid "c7748832-c87b-40b1-8193-491b6b1d51d9")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "b218ae01-cf75-445e-ac84-158fa5bf3682")
 			(effects
@@ -31317,7 +31317,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -31326,7 +31326,7 @@
 			(uuid "b7689158-f694-4eea-88cb-2fd9db4657b4")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -31980,11 +31980,11 @@
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "991fe1e8-964b-45e3-b81e-f01249b2212c")
-		(at 59.475 141.345)
+		(at 82 164 90)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C4"
-			(at 0 -1.16 0)
+			(at 0 -1.16 90)
 			(layer "F.SilkS")
 			(uuid "9c3a5dad-035c-405c-b8fe-35220e0144ca")
 			(effects
@@ -31995,7 +31995,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 0 1.16 0)
+			(at 0 1.16 90)
 			(layer "F.Fab")
 			(uuid "7a0895f4-c3eb-43e1-bf63-a278f06b6d55")
 			(effects
@@ -32006,7 +32006,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8fe96dc6-e428-45de-a0c8-d67e2b182a9f")
@@ -32017,7 +32017,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4d41b15b-5aa2-4da3-b0e6-c3dd3fac172d")
@@ -32028,7 +32028,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f85a8749-d622-4226-99d8-f1f2dfbec503")
@@ -32040,7 +32040,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -32053,7 +32053,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C52923"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -32066,7 +32066,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -32079,7 +32079,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "CL05A105KA5NQNC"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -32146,7 +32146,7 @@
 			(uuid "d7f1edfa-df26-452f-a593-2a6e8d5dfad5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "eacbd8e2-8034-411e-aaab-183fef7e029f")
 			(effects
@@ -32157,7 +32157,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -32166,7 +32166,7 @@
 			(uuid "ebcdea2c-ab70-4e08-bc51-ab32a4f287cc")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -37356,7 +37356,7 @@
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")
 		(uuid "afb0870d-a267-41e9-a0e8-e08f4fa29e06")
-		(at 43.075 150.405)
+		(at 117.25 49.75)
 		(descr "SMD pad as test Point, diameter 2.0mm")
 		(tags "test point SMD pad")
 		(property "Reference" "TP5"
@@ -40068,7 +40068,7 @@
 	(footprint "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
 		(layer "F.Cu")
 		(uuid "ba62fc3a-55e8-4436-9e69-44ab04f3972b")
-		(at 61.565 158.405)
+		(at 78.5 165)
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW2"
@@ -41281,7 +41281,7 @@
 	(footprint "MountingHole:ToolingHole_1.152mm"
 		(layer "F.Cu")
 		(uuid "be4d19fd-8abd-4188-9b28-9886cb898a36")
-		(at 68.515 146.005)
+		(at 49.75 161.8)
 		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
 		(tags "mounting")
 		(property "Reference" "H2"
@@ -41401,13 +41401,13 @@
 			)
 			(polygon
 				(pts
-					(xy 69.215 146.005) (xy 69.194659 145.837479) (xy 69.134819 145.679694) (xy 69.038958 145.540814)
-					(xy 68.912645 145.428911) (xy 68.763223 145.350489) (xy 68.599376 145.310104) (xy 68.430624 145.310104)
-					(xy 68.266777 145.350489) (xy 68.117355 145.428911) (xy 67.991042 145.540814) (xy 67.895181 145.679694)
-					(xy 67.835341 145.837479) (xy 67.815 146.005) (xy 67.835341 146.172521) (xy 67.895181 146.330306)
-					(xy 67.991042 146.469186) (xy 68.117355 146.581089) (xy 68.266777 146.659511) (xy 68.430624 146.699896)
-					(xy 68.599376 146.699896) (xy 68.763223 146.659511) (xy 68.912645 146.581089) (xy 69.038958 146.469186)
-					(xy 69.134819 146.330306) (xy 69.194659 146.172521)
+					(xy 50.45 161.8) (xy 50.429659 161.632479) (xy 50.369819 161.474694) (xy 50.273958 161.335814)
+					(xy 50.147645 161.223911) (xy 49.998223 161.145489) (xy 49.834376 161.105104) (xy 49.665624 161.105104)
+					(xy 49.501777 161.145489) (xy 49.352355 161.223911) (xy 49.226042 161.335814) (xy 49.130181 161.474694)
+					(xy 49.070341 161.632479) (xy 49.05 161.8) (xy 49.070341 161.967521) (xy 49.130181 162.125306)
+					(xy 49.226042 162.264186) (xy 49.352355 162.376089) (xy 49.501777 162.454511) (xy 49.665624 162.494896)
+					(xy 49.834376 162.494896) (xy 49.998223 162.454511) (xy 50.147645 162.376089) (xy 50.273958 162.264186)
+					(xy 50.369819 162.125306) (xy 50.429659 161.967521)
 				)
 			)
 		)
@@ -45761,7 +45761,7 @@
 	(footprint "MountingHole:ToolingHole_1.152mm"
 		(layer "F.Cu")
 		(uuid "d64ff832-94f9-48c7-a50e-982548a182c4")
-		(at 68.515 148.455)
+		(at 49.75 164.25)
 		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
 		(tags "mounting")
 		(property "Reference" "H3"
@@ -45881,13 +45881,13 @@
 			)
 			(polygon
 				(pts
-					(xy 69.215 148.455) (xy 69.194659 148.287479) (xy 69.134819 148.129694) (xy 69.038958 147.990814)
-					(xy 68.912645 147.878911) (xy 68.763223 147.800489) (xy 68.599376 147.760104) (xy 68.430624 147.760104)
-					(xy 68.266777 147.800489) (xy 68.117355 147.878911) (xy 67.991042 147.990814) (xy 67.895181 148.129694)
-					(xy 67.835341 148.287479) (xy 67.815 148.455) (xy 67.835341 148.622521) (xy 67.895181 148.780306)
-					(xy 67.991042 148.919186) (xy 68.117355 149.031089) (xy 68.266777 149.109511) (xy 68.430624 149.149896)
-					(xy 68.599376 149.149896) (xy 68.763223 149.109511) (xy 68.912645 149.031089) (xy 69.038958 148.919186)
-					(xy 69.134819 148.780306) (xy 69.194659 148.622521)
+					(xy 50.45 164.25) (xy 50.429659 164.082479) (xy 50.369819 163.924694) (xy 50.273958 163.785814)
+					(xy 50.147645 163.673911) (xy 49.998223 163.595489) (xy 49.834376 163.555104) (xy 49.665624 163.555104)
+					(xy 49.501777 163.595489) (xy 49.352355 163.673911) (xy 49.226042 163.785814) (xy 49.130181 163.924694)
+					(xy 49.070341 164.082479) (xy 49.05 164.25) (xy 49.070341 164.417521) (xy 49.130181 164.575306)
+					(xy 49.226042 164.714186) (xy 49.352355 164.826089) (xy 49.501777 164.904511) (xy 49.665624 164.944896)
+					(xy 49.834376 164.944896) (xy 49.998223 164.904511) (xy 50.147645 164.826089) (xy 50.273958 164.714186)
+					(xy 50.369819 164.575306) (xy 50.429659 164.417521)
 				)
 			)
 		)
@@ -46467,7 +46467,7 @@
 	(footprint "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
 		(layer "F.Cu")
 		(uuid "dc4b2a6a-e53e-4a8d-9ba5-716b7db5191e")
-		(at 61.565 153.855)
+		(at 78.5 160.5)
 		(descr "SMD Tactile Switch, 3.9x3x2 mm, https://lcsc.com/datasheet/lcsc_datasheet_2504101957_XUNPU-TS-1088-AR02016_C720477.pdf")
 		(tags "Tactile Switch")
 		(property "Reference" "SW1"
@@ -51272,7 +51272,7 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "f1f96cc3-e672-4efd-8132-7cfb5a8ff47a")
-		(at 46.875 157.255)
+		(at 46.75 167)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID3"
@@ -53522,7 +53522,7 @@
 	(footprint "Package_SON:Texas_PWSON-N6"
 		(layer "F.Cu")
 		(uuid "fd6b3c3b-dbae-4219-bbd6-049566cdf067")
-		(at 32.595 155.965)
+		(at 32.75 152.75)
 		(descr "Plastic Small Outline No-Lead http://www.ti.com/lit/ml/mpds176e/mpds176e.pdf")
 		(tags "Plastic Small Outline No-Lead")
 		(property "Reference" "U3"
