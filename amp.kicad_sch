@@ -6552,7 +6552,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 218.44 63.8048 0)
 			(hide yes)
 			(show_name no)
@@ -6596,7 +6596,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
+		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
 			(at 214.63 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6618,7 +6618,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C21120"
+		(property "JLCPCB Part #" "C16772"
 			(at 214.63 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7083,7 +7083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 218.44 84.1248 0)
 			(hide yes)
 			(show_name no)
@@ -7127,7 +7127,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
+		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
 			(at 214.63 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7149,7 +7149,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C21120"
+		(property "JLCPCB Part #" "C16772"
 			(at 214.63 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10698,7 +10698,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 218.44 124.7648 0)
 			(hide yes)
 			(show_name no)
@@ -10742,7 +10742,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
+		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
 			(at 214.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -10764,7 +10764,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C21120"
+		(property "JLCPCB Part #" "C16772"
 			(at 214.63 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14016,7 +14016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 218.44 104.4448 0)
 			(hide yes)
 			(show_name no)
@@ -14060,7 +14060,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "CL10B224KA8NNNC"
+		(property "Manufacturer Part Number" "CL05B224KO5NNNC"
 			(at 214.63 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14082,7 +14082,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part #" "C21120"
+		(property "JLCPCB Part #" "C16772"
 			(at 214.63 105.41 0)
 			(hide yes)
 			(show_name no)
