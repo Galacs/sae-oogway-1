@@ -20565,11 +20565,11 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "61f5ec7f-a4cc-44b5-ae88-4cbd6d8a185d")
-		(at 125.5 163.65)
+		(at 136 66 90)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID2"
-			(at 0 -1.95 0)
+			(at 0 -1.95 90)
 			(layer "F.SilkS")
 			(uuid "bb3bb0d0-1cb2-4444-ae78-fb7558bbfafd")
 			(effects
@@ -20580,7 +20580,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 0 1.95 0)
+			(at 0 1.95 90)
 			(layer "F.Fab")
 			(uuid "4668db21-46a6-442a-8f1c-144f15753f6b")
 			(effects
@@ -20591,7 +20591,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6616165b-095a-4f41-b5fe-a92737057ef9")
@@ -20602,7 +20602,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9cd69d2f-2663-4349-8bec-209cdd01cc77")
@@ -20613,7 +20613,7 @@
 			)
 		)
 		(property "KiLib_Generator" "fiducial"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "b69bb2a0-655c-4beb-9810-35d1fc3cc0ba")
@@ -20659,7 +20659,7 @@
 			(uuid "7fe1c5e4-d6d7-47e8-b6a7-fbe44453ca71")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a4b3d8b8-1838-4398-932c-4ec649c7308d")
 			(effects
@@ -20670,7 +20670,7 @@
 			)
 		)
 		(pad "" smd circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1 1)
 			(property pad_prop_fiducial_glob)
 			(layers "F.Cu" "F.Mask")
@@ -20893,11 +20893,11 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "637d8dfc-8978-4a84-a310-b58673f7e7b5")
-		(at 125.5 160.1)
+		(at 176 136 90)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID1"
-			(at 0 -1.95 0)
+			(at 0 -1.95 90)
 			(layer "F.SilkS")
 			(uuid "80e3828a-4694-4548-87c3-fb8fa9fc013d")
 			(effects
@@ -20908,7 +20908,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 0 1.95 0)
+			(at 0 1.95 90)
 			(layer "F.Fab")
 			(uuid "b4932ff0-ab2a-4a5e-9df9-c9a424f8ae9c")
 			(effects
@@ -20919,7 +20919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "55efadd5-a664-48a5-8de7-cfb4d358d885")
@@ -20930,7 +20930,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89bee6c9-3bf5-48ed-96d0-4b2da7e55db0")
@@ -20941,7 +20941,7 @@
 			)
 		)
 		(property "KiLib_Generator" "fiducial"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "23113eed-41d2-47f2-a89e-3987a9008639")
@@ -20987,7 +20987,7 @@
 			(uuid "59839739-81e0-4c09-bbed-f9a14f639ed4")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "00492482-eef2-46df-9974-40d0f582fbdb")
 			(effects
@@ -20998,7 +20998,7 @@
 			)
 		)
 		(pad "" smd circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1 1)
 			(property pad_prop_fiducial_glob)
 			(layers "F.Cu" "F.Mask")
@@ -25198,11 +25198,11 @@
 	(footprint "MountingHole:ToolingHole_1.152mm"
 		(layer "F.Cu")
 		(uuid "7b629f55-c437-414d-9e59-74372101d9dd")
-		(at 128.5 159.55)
+		(at 166 140 90)
 		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
 		(tags "mounting")
 		(property "Reference" "H1"
-			(at 0 -1.5 0)
+			(at 0 -1.5 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "6f615efd-ab3c-429e-8fb5-6014649ef25c")
@@ -25214,7 +25214,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 0 1.6 0)
+			(at 0 1.6 90)
 			(layer "F.Fab")
 			(uuid "6f1e7d04-0ad1-415b-9dfb-92edf3144c31")
 			(effects
@@ -25225,7 +25225,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25238,7 +25238,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25274,7 +25274,7 @@
 			(uuid "1db656f5-202e-4c44-b758-2e191bda01ab")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "969775c2-94fa-4b82-b718-d4c220901818")
 			(effects
@@ -25285,7 +25285,7 @@
 			)
 		)
 		(pad "" np_thru_hole circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.152 1.152)
 			(drill 1.152)
 			(layers "*.Cu" "*.Mask")
@@ -25318,13 +25318,13 @@
 			)
 			(polygon
 				(pts
-					(xy 129.2 159.55) (xy 129.179659 159.382479) (xy 129.119819 159.224694) (xy 129.023958 159.085814)
-					(xy 128.897645 158.973911) (xy 128.748223 158.895489) (xy 128.584376 158.855104) (xy 128.415624 158.855104)
-					(xy 128.251777 158.895489) (xy 128.102355 158.973911) (xy 127.976042 159.085814) (xy 127.880181 159.224694)
-					(xy 127.820341 159.382479) (xy 127.8 159.55) (xy 127.820341 159.717521) (xy 127.880181 159.875306)
-					(xy 127.976042 160.014186) (xy 128.102355 160.126089) (xy 128.251777 160.204511) (xy 128.415624 160.244896)
-					(xy 128.584376 160.244896) (xy 128.748223 160.204511) (xy 128.897645 160.126089) (xy 129.023958 160.014186)
-					(xy 129.119819 159.875306) (xy 129.179659 159.717521)
+					(xy 166 139.3) (xy 165.832479 139.320341) (xy 165.674694 139.380181) (xy 165.535814 139.476042)
+					(xy 165.423911 139.602355) (xy 165.345489 139.751777) (xy 165.305104 139.915624) (xy 165.305104 140.084376)
+					(xy 165.345489 140.248223) (xy 165.423911 140.397645) (xy 165.535814 140.523958) (xy 165.674694 140.619819)
+					(xy 165.832479 140.679659) (xy 166 140.7) (xy 166.167521 140.679659) (xy 166.325306 140.619819)
+					(xy 166.464186 140.523958) (xy 166.576089 140.397645) (xy 166.654511 140.248223) (xy 166.694896 140.084376)
+					(xy 166.694896 139.915624) (xy 166.654511 139.751777) (xy 166.576089 139.602355) (xy 166.464186 139.476042)
+					(xy 166.325306 139.380181) (xy 166.167521 139.320341)
 				)
 			)
 		)
@@ -41022,11 +41022,11 @@
 	(footprint "MountingHole:ToolingHole_1.152mm"
 		(layer "F.Cu")
 		(uuid "be4d19fd-8abd-4188-9b28-9886cb898a36")
-		(at 128.5 162)
+		(at 150 54 90)
 		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
 		(tags "mounting")
 		(property "Reference" "H2"
-			(at 0 -1.5 0)
+			(at 0 -1.5 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "e4830b88-3cd6-4f8c-bf26-07f2a0b48964")
@@ -41038,7 +41038,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 0 1.6 0)
+			(at 0 1.6 90)
 			(layer "F.Fab")
 			(uuid "60828534-0a67-4dca-a663-66f4a0b70b79")
 			(effects
@@ -41049,7 +41049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -41062,7 +41062,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -41098,7 +41098,7 @@
 			(uuid "3b44af5e-6011-4e4d-bb2f-dccb4189c7c1")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "2a4e8656-93e5-4d18-9b7a-77aeb8cda94f")
 			(effects
@@ -41109,7 +41109,7 @@
 			)
 		)
 		(pad "" np_thru_hole circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.152 1.152)
 			(drill 1.152)
 			(layers "*.Cu" "*.Mask")
@@ -41142,13 +41142,12 @@
 			)
 			(polygon
 				(pts
-					(xy 129.2 162) (xy 129.179659 161.832479) (xy 129.119819 161.674694) (xy 129.023958 161.535814)
-					(xy 128.897645 161.423911) (xy 128.748223 161.345489) (xy 128.584376 161.305104) (xy 128.415624 161.305104)
-					(xy 128.251777 161.345489) (xy 128.102355 161.423911) (xy 127.976042 161.535814) (xy 127.880181 161.674694)
-					(xy 127.820341 161.832479) (xy 127.8 162) (xy 127.820341 162.167521) (xy 127.880181 162.325306)
-					(xy 127.976042 162.464186) (xy 128.102355 162.576089) (xy 128.251777 162.654511) (xy 128.415624 162.694896)
-					(xy 128.584376 162.694896) (xy 128.748223 162.654511) (xy 128.897645 162.576089) (xy 129.023958 162.464186)
-					(xy 129.119819 162.325306) (xy 129.179659 162.167521)
+					(xy 150 53.3) (xy 149.832479 53.320341) (xy 149.674694 53.380181) (xy 149.535814 53.476042) (xy 149.423911 53.602355)
+					(xy 149.345489 53.751777) (xy 149.305104 53.915624) (xy 149.305104 54.084376) (xy 149.345489 54.248223)
+					(xy 149.423911 54.397645) (xy 149.535814 54.523958) (xy 149.674694 54.619819) (xy 149.832479 54.679659)
+					(xy 150 54.7) (xy 150.167521 54.679659) (xy 150.325306 54.619819) (xy 150.464186 54.523958) (xy 150.576089 54.397645)
+					(xy 150.654511 54.248223) (xy 150.694896 54.084376) (xy 150.694896 53.915624) (xy 150.654511 53.751777)
+					(xy 150.576089 53.602355) (xy 150.464186 53.476042) (xy 150.325306 53.380181) (xy 150.167521 53.320341)
 				)
 			)
 		)
@@ -45504,11 +45503,11 @@
 	(footprint "MountingHole:ToolingHole_1.152mm"
 		(layer "F.Cu")
 		(uuid "d64ff832-94f9-48c7-a50e-982548a182c4")
-		(at 128.5 164.45)
+		(at 216 82 90)
 		(descr "Tooling Hole 1.152mm, 1.3mm solder mask, JLCPCB specification, https://jlcpcb.com/help/article/How-to-add-tooling-holes-for-PCB-assembly-order")
 		(tags "mounting")
 		(property "Reference" "H3"
-			(at 0 -1.5 0)
+			(at 0 -1.5 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "44ec316b-ad0d-4965-8a37-f2260267bd83")
@@ -45520,7 +45519,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 0 1.6 0)
+			(at 0 1.6 90)
 			(layer "F.Fab")
 			(uuid "9625a225-91f9-49b4-bba6-2b2679f7b17c")
 			(effects
@@ -45531,7 +45530,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -45544,7 +45543,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -45580,7 +45579,7 @@
 			(uuid "e2aabba3-3f62-4b4e-a963-2f4d9d12d255")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "1bfb9b51-e758-4e69-a8d7-ac4cfded82b9")
 			(effects
@@ -45591,7 +45590,7 @@
 			)
 		)
 		(pad "" np_thru_hole circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1.152 1.152)
 			(drill 1.152)
 			(layers "*.Cu" "*.Mask")
@@ -45624,13 +45623,12 @@
 			)
 			(polygon
 				(pts
-					(xy 129.2 164.45) (xy 129.179659 164.282479) (xy 129.119819 164.124694) (xy 129.023958 163.985814)
-					(xy 128.897645 163.873911) (xy 128.748223 163.795489) (xy 128.584376 163.755104) (xy 128.415624 163.755104)
-					(xy 128.251777 163.795489) (xy 128.102355 163.873911) (xy 127.976042 163.985814) (xy 127.880181 164.124694)
-					(xy 127.820341 164.282479) (xy 127.8 164.45) (xy 127.820341 164.617521) (xy 127.880181 164.775306)
-					(xy 127.976042 164.914186) (xy 128.102355 165.026089) (xy 128.251777 165.104511) (xy 128.415624 165.144896)
-					(xy 128.584376 165.144896) (xy 128.748223 165.104511) (xy 128.897645 165.026089) (xy 129.023958 164.914186)
-					(xy 129.119819 164.775306) (xy 129.179659 164.617521)
+					(xy 216 81.3) (xy 215.832479 81.320341) (xy 215.674694 81.380181) (xy 215.535814 81.476042) (xy 215.423911 81.602355)
+					(xy 215.345489 81.751777) (xy 215.305104 81.915624) (xy 215.305104 82.084376) (xy 215.345489 82.248223)
+					(xy 215.423911 82.397645) (xy 215.535814 82.523958) (xy 215.674694 82.619819) (xy 215.832479 82.679659)
+					(xy 216 82.7) (xy 216.167521 82.679659) (xy 216.325306 82.619819) (xy 216.464186 82.523958) (xy 216.576089 82.397645)
+					(xy 216.654511 82.248223) (xy 216.694896 82.084376) (xy 216.694896 81.915624) (xy 216.654511 81.751777)
+					(xy 216.576089 81.602355) (xy 216.464186 81.476042) (xy 216.325306 81.380181) (xy 216.167521 81.320341)
 				)
 			)
 		)
@@ -51018,11 +51016,11 @@
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "f1f96cc3-e672-4efd-8132-7cfb5a8ff47a")
-		(at 125.5 167.2)
+		(at 211 72 90)
 		(descr "Fiducial, circular marking, 1mm bare copper, 2mm soldermask opening (Level A)")
 		(tags "fiducial")
 		(property "Reference" "FID3"
-			(at 0 -1.95 0)
+			(at 0 -1.95 90)
 			(layer "F.SilkS")
 			(uuid "8723b2a8-1c39-49fb-9b5e-530516758416")
 			(effects
@@ -51033,7 +51031,7 @@
 			)
 		)
 		(property "Value" "Fiducial"
-			(at 0 1.95 0)
+			(at 0 1.95 90)
 			(layer "F.Fab")
 			(uuid "120e02b8-31da-4e4e-97b3-5514be2ac5cf")
 			(effects
@@ -51044,7 +51042,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9792314-c958-4dac-a18a-e2e68fb304fc")
@@ -51055,7 +51053,7 @@
 			)
 		)
 		(property "Description" "Fiducial Marker"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7a32da08-9f0a-4de4-8d72-42d73b889a5b")
@@ -51066,7 +51064,7 @@
 			)
 		)
 		(property "KiLib_Generator" "fiducial"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "f68d00aa-f1ec-42ed-ba6d-4e5ecd1aa271")
@@ -51112,7 +51110,7 @@
 			(uuid "d24dc2cc-64a4-45b2-a71d-1dee90cc947a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "4408ccaa-1309-4f5d-af37-101a2401c563")
 			(effects
@@ -51123,7 +51121,7 @@
 			)
 		)
 		(pad "" smd circle
-			(at 0 0)
+			(at 0 0 90)
 			(size 1 1)
 			(property pad_prop_fiducial_glob)
 			(layers "F.Cu" "F.Mask")
